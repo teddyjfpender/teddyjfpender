@@ -1,1 +1,1 @@
-Haskell, Zig, Rust, and Isabelle.
+Zig, OCaml, Rust, and Isabelle.
